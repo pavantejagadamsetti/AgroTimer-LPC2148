@@ -2,7 +2,9 @@
 
 ### Intelligent Plant Monitoring and Automated Irrigation System
 
-\<p align="center">   \*\*ARM7 LPC2148 | Embedded C | Keil µVision | Proteus\*\* \</p>
+<p align="center">
+  **ARM7 LPC2148 | Embedded C | Keil µVision | Proteus**
+</p>
 
 ---
 
@@ -40,40 +42,37 @@ LM35 Temperature ──────┤
 
 ## 4. Hardware Components
 
-| Component            | Function                         |
-| -------------------- | -------------------------------- |
-| ARM7 LPC2148         | Main processing and control      |
-| Soil Moisture Sensor | Soil moisture input              |
-| LM35                 | Temperature sensing              |
-| 16x2 LCD             | System information display       |
-| 4x4 Matrix Keypad    | User input and settings          |
-| LED Indicator        | Irrigation output representation |
+| Component | Function |
+|---|---|
+| ARM7 LPC2148 | Main processing and control |
+| Soil Moisture Sensor | Soil moisture input |
+| LM35 | Temperature sensing |
+| 16x2 LCD | System information display |
+| 4x4 Matrix Keypad | User input and settings |
+| LED Indicator | Irrigation output representation |
 
 ## 5. Software and Development Tools
 
-| Tool                 | Application                       |
-| -------------------- | --------------------------------- |
-| Keil µVision         | Embedded C coding and compilation |
-| Proteus Design Suite | Circuit design and simulation     |
-| Embedded C           | Microcontroller programming       |
+| Tool | Application |
+|---|---|
+| Keil µVision | Embedded C coding and compilation |
+| Proteus Design Suite | Circuit design and simulation |
+| Embedded C | Microcontroller programming |
 
 ## 6. Functional Capabilities
 
 **Monitoring**
-
 - Soil moisture input monitoring.
 - Temperature sensing using LM35.
 - LCD-based information display.
 
 **User Interface**
-
 - Keypad-based navigation and configuration.
 - Dry-limit configuration.
 - Time and schedule settings.
 - Maximum runtime setting.
 
 **Control Logic**
-
 - Automatic and manual operating modes.
 - Irrigation output status indication.
 - Emergency-stop functionality.
@@ -94,7 +93,61 @@ AgroTimer-LPC2148/
 
 ## 8. Project Gallery
 
-Project photographs are organized in the `Images` folder, documenting the hardware setup, sensor interfaces and configuration screens.
+The following photographs document the project setup, sensor interfaces, operating modes and configuration screens.
+
+### 8.1 Hardware Setup
+
+![Project Overview](Images/01-project-overview.jpg)
+
+*Overall project setup.*
+
+![Hardware Connections](Images/02-hardware-connections.jpg)
+
+*Hardware interfacing.*
+
+![Keypad Operation](Images/03-keypad-operation.jpg)
+
+*Keypad operation.*
+
+### 8.2 Sensor Interfacing
+
+![Soil Moisture Sensor Setup](Images/04-soil-moisture-sensor1.jpg)
+
+![Soil Moisture Sensor](Images/05-soil-moisture-sensor.jpg)
+
+![LM35 Temperature Sensor](Images/06-lm35-temperature-sensor.jpg)
+
+### 8.3 Operating Modes
+
+![Automatic Mode OFF](Images/07-automated-mode-off.jpg)
+
+![Automatic Mode ON](Images/08-automated-mode-on.jpg)
+
+![Manual Mode OFF](Images/11-manual-mode-off.jpg)
+
+![Manual Mode ON](Images/12-manual-mode-on.jpg)
+
+### 8.4 System Configuration
+
+![Dry Limit Setting](Images/09-Dry-limit-set.jpg)
+
+![Dry Limit Configuration](Images/10-Dry-limit-set1.jpg)
+
+![Schedule Time](Images/13-schedule-time.jpg)
+
+![Schedule Time Configuration](Images/14-schedule-time-set.jpg)
+
+![Time Setting](Images/15-set-time.jpg)
+
+![Time Setting Interface](Images/16-set-time1.jpg)
+
+### 8.5 Runtime and Emergency Stop
+
+![Maximum Runtime](Images/17-Max-Runtime.jpg)
+
+![Maximum Runtime Setting](Images/18-Max-Runtime-set.jpg)
+
+![Emergency Stop](Images/19-Emergency-stop.jpg)
 
 ## 9. Development Workflow
 
@@ -121,29 +174,29 @@ The current output indicator is an LED representing the irrigation motor/pump st
 
 ## 12. Project Information
 
-| Item                 | Details                                 |
-| -------------------- | --------------------------------------- |
-| Project Name         | AgroTimer                               |
-| Controller           | ARM7 LPC2148                            |
-| Programming Language | Embedded C                              |
-| IDE                  | Keil µVision                            |
-| Circuit Design       | Proteus                                 |
-| Application Area     | Plant Monitoring and Irrigation Control |
+| Item | Details |
+|---|---|
+| Project Name | AgroTimer |
+| Controller | ARM7 LPC2148 |
+| Programming Language | Embedded C |
+| IDE | Keil µVision |
+| Circuit Design | Proteus |
+| Application Area | Plant Monitoring and Irrigation Control |
 
 ---
 
 ## 13. Author Details
 
-| Field                | Information                                                    |
-| -------------------- | -------------------------------------------------------------- |
-| Author Name          | Pavan Teja Gadamsetti                                          |
-| GitHub Profile       | [@pavantejagadamsetti](https://github.com/pavantejagadamsetti) |
-| Project Domain       | Embedded Systems                                               |
-| Microcontroller      | ARM7 LPC2148                                                   |
-| Programming Language | Embedded C                                                     |
+| Field | Information |
+|---|---|
+| Author Name | Pavan Teja Gadamsetti |
+| GitHub Profile | [@pavantejagadamsetti](https://github.com/pavantejagadamsetti) |
+| Project Domain | Embedded Systems |
+| Microcontroller | ARM7 LPC2148 |
+| Programming Language | Embedded C |
 
 ---
 
-\<p align="center">
-&#x20; \*\*AgroTimer — Embedded Systems Learning Project\*\*
-\</p>
+<p align="center">
+  **AgroTimer — Embedded Systems Learning Project**
+</p>
