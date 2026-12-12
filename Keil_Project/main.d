@@ -1,0 +1,12 @@
+.\main.o: main.c
+.\main.o: C:\Keil\ARM\Inc\Philips\LPC21xx.h
+.\main.o: delay.h
+.\main.o: lcdproj.h
+.\main.o: adc.h
+.\main.o: interruptproj.h
+.\main.o: rtc.h
+.\main.o: keypadproj.h
+.\main.o: gpio.h
+.\main.o: menu.h
+.\main.o: irrigation.h
+.\main.o: uart.h

@@ -1,0 +1,9 @@
+.\menu.o: menu.c
+.\menu.o: C:\Keil\ARM\Inc\Philips\LPC21xx.h
+.\menu.o: uart.h
+.\menu.o: delay.h
+.\menu.o: lcdproj.h
+.\menu.o: rtc.h
+.\menu.o: keypadproj.h
+.\menu.o: gpio.h
+.\menu.o: menu.h

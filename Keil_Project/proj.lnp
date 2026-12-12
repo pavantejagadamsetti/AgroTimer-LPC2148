@@ -1,0 +1,18 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\lcdproj.o"
+".\delay.o"
+".\adc.o"
+".\interruptproj.o"
+".\main.o"
+".\rtc.o"
+".\keypadproj.o"
+".\timer.o"
+".\gpio.o"
+".\uart.o"
+".\irrigation.o"
+".\menu.o"
+--strict --scatter ".\proj.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\proj.map" -o .\proj.axf
